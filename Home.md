@@ -620,7 +620,12 @@ The DESeq2 analysis above generated both MA and Volcano plots based on these dat
 
     %  xpdf DESeq2_trans/Trinity.isoform.counts.matrix.GSNO_vs_wt.DESeq2.DE_results.MA_n_Volcano.pdf
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/volcano_plots.png" width=450 />
+
+The first page of the multi-page pdf file shows the MA plot:
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/MA_plot.png" width=450 />
+
+The second page shows the volcano plot:
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/volcano_plot.png" width=450 />
 
 The red data points correspond to all those features that were identified as being significant with an FDR <= 0.05.
 
