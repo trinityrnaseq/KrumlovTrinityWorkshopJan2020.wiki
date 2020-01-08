@@ -548,7 +548,7 @@ Try plotting the ExN50 statistics:
 
     % $TRINITY_HOME/util/misc/plot_ExN50_statistic.Rscript ExN50.stats
     
-    % xpdf ExN50.stats.plot.pdf
+    % xpdf ExN50_plot.pdf
 
 
 <img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/ExN50_stats.png" width=450 />
