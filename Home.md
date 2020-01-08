@@ -708,7 +708,7 @@ Be sure you're in your base working directory:
 
 .
    
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshop
 
 
 Now, run the DE analysis at the gene level like so:
@@ -731,13 +731,13 @@ Let's move on and make use of those outputs later.  With your own data, however,
 
 Now we have a bunch of transcript sequences and have identified some subset of them that appear to be biologically interesting in that they're differentially expressed between our two conditions - but we don't really know what they are or what biological functions they might represent.  We can explore their potential functions by functionally annotating them using our Trinotate software and analysis protocol.  To learn more about Trinotate, you can visit the [Trinotate website](http://trinotate.github.io/).
 
-Again, let's make sure that we're back in our primary working directory called 'KrumlovTrinityWorkshopJan2020':
+Again, let's make sure that we're back in our primary working directory called 'KrumlovTrinityWorkshop':
 
     % pwd
 
 .
 
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshop
 
 If you're not in the above directory, then relocate yourself to it.
 
@@ -867,7 +867,7 @@ As a sanity check, be sure you're currently located in your 'Trinotate/' working
     % pwd
 .
 
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020/Trinotate
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshop/Trinotate
 
 
 Copy the provided Trinotate.sqlite boilerplate database into your Trinotate working directory like so:
@@ -937,7 +937,7 @@ Once again, verify that you're currently in the Trinotate/ working directory:
 
 .
 
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020/Trinotate
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshop/Trinotate
 
 >**Words of caution**: There are now a bunch of steps that involve loading data into the Trinotate database.  Be sure to not accidentally skip any of them, as it'll impact your ability to navigate the data in TrinotateWeb later on.  
 
@@ -1003,7 +1003,7 @@ You should see a web form like so:
 
 <img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/TrinotateWeb_entrypoint2017.png" width=450 />
 
-In the text box, put the path to your Trinotate.sqlite database, as shown above ("/home/genomics/workshop_materials/KrumlovTrinityWorkshopJan2020/Trinotate/Trinotate.sqlite").  Click 'Submit'.
+In the text box, put the path to your Trinotate.sqlite database, as shown above ("/home/genomics/workshop_materials/KrumlovTrinityWorkshop/Trinotate/Trinotate.sqlite").  Click 'Submit'.
 
 You should now have TrinotateWeb running and serving the content in your Trinotate database:
 
