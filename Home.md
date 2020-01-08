@@ -939,6 +939,9 @@ Once again, verify that you're currently in the Trinotate/ working directory:
 
     /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020/Trinotate
 
+>*Words of caution*: There are now a bunch of steps that involve loading data into the Trinotate database.  Be sure to not accidentally skip any of them, as it'll impact your ability to navigate the data in TrinotateWeb later on.  
+
+
 Now, load in the transcript expression data stored in the matrices we built earlier:
 
     %  $TRINOTATE_HOME/util/transcript_expression/import_expression_and_DE_results.pl \
