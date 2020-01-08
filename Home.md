@@ -18,7 +18,7 @@ After launching and connecting to your running instance of the AMI, change your 
 
         %  cd workshop_materials
 
-        %  mv KrumlovTrinityWorkshop2019 KrumlovTrinityWorkshop
+        %  mv KrumlovTrinityWorkshopJan2019 KrumlovTrinityWorkshop
 
         %  cd KrumlovTrinityWorkshop
 
