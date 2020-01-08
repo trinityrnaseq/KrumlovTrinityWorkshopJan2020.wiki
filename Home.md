@@ -18,11 +18,11 @@ After launching and connecting to your running instance of the AMI, change your 
 
         %  cd workshop_materials
 
-        %  cd transcriptomics
+        %  mv KrumlovTrinityWorkshop2019 KrumlovTrinityWorkshop
 
         %  cd KrumlovTrinityWorkshop
 
->Yes, you could have just 'cd workshop_materials/transcriptomics/KrumlovTrinityWorkshop', but here we're taking the slower scenic route. Feel free to look around and run 'ls' to see what other files or directories are there along the way and get a feel for where you are in the file system - which is particularly useful if you're new to unix.
+
 
 This 'KrumlovTrinityWorkshop' will be the base working directory for all the exercises below. We'll create other subdirectories here and move back and forth to our various workspaces that we generate along the way.
 
