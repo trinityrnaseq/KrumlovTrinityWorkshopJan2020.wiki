@@ -22,9 +22,9 @@ After launching and connecting to your running instance of the AMI, change your 
 
         %  cd KrumlovTrinityWorkshop
 
->Yes, you could have just 'cd workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2018', but here we're taking the slower scenic route. Feel free to look around and run 'ls' to see what other files or directories are there along the way and get a feel for where you are in the file system - which is particularly useful if you're new to unix.
+>Yes, you could have just 'cd workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020', but here we're taking the slower scenic route. Feel free to look around and run 'ls' to see what other files or directories are there along the way and get a feel for where you are in the file system - which is particularly useful if you're new to unix.
 
-This 'KrumlovTrinityWorkshopJan2018' will be the base working directory for all the exercises below. We'll create other subdirectories here and move back and forth to our various workspaces that we generate along the way.
+This 'KrumlovTrinityWorkshopJan2020' will be the base working directory for all the exercises below. We'll create other subdirectories here and move back and forth to our various workspaces that we generate along the way.
 
 
 ## Before We Begin
@@ -269,7 +269,7 @@ Then, you can launch IGV on these data like so:
 
 Select different transcripts for viewing.  Since we only aligned one of our sets of reads, you may not find coverage across entire sequences.  We would need to align all the reads for a more comprehensive view.  We'll skip that for now.
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/krumlov_IGV_bowtie.png" width=450 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/krumlov_IGV_bowtie.png" width=450 />
 
 
 Take some time to familiarize yourself with IGV. Look at a few transcripts and consider the read support. View the reads as pairs to examine the paired-read linkages. (hint: cntrl-click, 'view as pairs').
@@ -548,19 +548,19 @@ Try plotting the ExN50 statistics:
     % xpdf ExN50.stats.plot.pdf
 
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/ExN50_stats.png" width=450 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/ExN50_stats.png" width=450 />
 
 
 As you can see, the N50 value will tend to peak at a value higher than that computed using the entire data set.  With a high quality transcriptome assembly, the N50 value should peak at ~90% of the expression data, which we refer to as the E90N50 value. Reporting the E90N50 contig length and the E90 transcript count are more meaningful than reporting statistics based on the entire set of assembled transcripts.  Remember the caveat in assembling this tiny data set.  A plot based on a larger set of reads looks like so:
 
 Assembly using 900K PE reads:
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/0.9M_PE_ExN50.png" width=200 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/0.9M_PE_ExN50.png" width=200 />
 
 Assembly using 4.5M PE reads:
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/4.5M_PE_ExN50.png" width=200 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/4.5M_PE_ExN50.png" width=200 />
 
 Assembly using 18M PE reads:
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/18M_PE_ExN50.png" width=200 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/18M_PE_ExN50.png" width=200 />
 
 
 You can see that as you sequence deeper, you'll end up with an assembly that has an ExN50 peak that approaches the use of ~90% of the expression data.
@@ -617,7 +617,7 @@ The DESeq2 analysis above generated both MA and Volcano plots based on these dat
 
     %  xpdf DESeq2_trans/Trinity.isoform.counts.matrix.GSNO_vs_wt.DESeq2.DE_results.MA_n_Volcano.pdf
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/volcano_plots.png" width=450 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/volcano_plots.png" width=450 />
 
 The red data points correspond to all those features that were identified as being significant with an FDR <= 0.05.
 
@@ -661,7 +661,7 @@ Also included among these files is a heatmap 'diffExpr.P1e-3_C2.matrix.log2.cent
 
      % xpdf diffExpr.P1e-3_C2.matrix.log2.centered.genes_vs_samples_heatmap.pdf
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/DE_genes_heatmap.png" width=450 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/DE_genes_heatmap.png" width=450 />
 
 The expression values are plotted in log2 space and mean-centered (mean expression value for each feature is subtracted from each of its expression values in that row), and shows upregulated expression as yellow and downregulated expression as purple. 
 
@@ -681,7 +681,7 @@ This creates a directory containing the individual transcript clusters, includin
 
      % xpdf diffExpr.P1e-3_C2.matrix.RData.clusters_fixed_P_60/my_cluster_plots.pdf
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/DE_clusters.png" width=450 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/DE_clusters.png" width=450 />
 
 
 
@@ -700,7 +700,7 @@ Be sure you're in your base working directory:
 
 .
    
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2018
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020
 
 
 Now, run the DE analysis at the gene level like so:
@@ -723,13 +723,13 @@ Let's move on and make use of those outputs later.  With your own data, however,
 
 Now we have a bunch of transcript sequences and have identified some subset of them that appear to be biologically interesting in that they're differentially expressed between our two conditions - but we don't really know what they are or what biological functions they might represent.  We can explore their potential functions by functionally annotating them using our Trinotate software and analysis protocol.  To learn more about Trinotate, you can visit the [Trinotate website](http://trinotate.github.io/).
 
-Again, let's make sure that we're back in our primary working directory called 'KrumlovTrinityWorkshopJan2018':
+Again, let's make sure that we're back in our primary working directory called 'KrumlovTrinityWorkshopJan2020':
 
     % pwd
 
 .
 
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2018
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020
 
 If you're not in the above directory, then relocate yourself to it.
 
@@ -859,7 +859,7 @@ As a sanity check, be sure you're currently located in your 'Trinotate/' working
     % pwd
 .
 
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2018/Trinotate
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020/Trinotate
 
 
 Copy the provided Trinotate.sqlite boilerplate database into your Trinotate working directory like so:
@@ -929,7 +929,7 @@ Once again, verify that you're currently in the Trinotate/ working directory:
 
 .
 
-    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2018/Trinotate
+    /home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020/Trinotate
 
 Now, load in the transcript expression data stored in the matrices we built earlier:
 
@@ -990,13 +990,13 @@ Now, visit the following URL in Google Chrome: <http://localhost:8686/cgi-bin/in
 
 You should see a web form like so:
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/TrinotateWeb_entrypoint2017.png" width=450 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/TrinotateWeb_entrypoint2017.png" width=450 />
 
-In the text box, put the path to your Trinotate.sqlite database, as shown above ("/home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2018/Trinotate/Trinotate.sqlite").  Click 'Submit'.
+In the text box, put the path to your Trinotate.sqlite database, as shown above ("/home/genomics/workshop_materials/transcriptomics/KrumlovTrinityWorkshopJan2020/Trinotate/Trinotate.sqlite").  Click 'Submit'.
 
 You should now have TrinotateWeb running and serving the content in your Trinotate database:
 
-<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2018/images/TrinotateWeb_homepage.png" width=450 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/KrumlovTrinityWorkshopJan2020/images/TrinotateWeb_homepage.png" width=450 />
 
 Take some time to click the various tabs and explore what's available.
 
