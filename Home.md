@@ -275,6 +275,9 @@ Select different transcripts for viewing.  Since we only aligned one of our sets
 Take some time to familiarize yourself with IGV. Look at a few transcripts and consider the read support. View the reads as pairs to examine the paired-read linkages. (hint: cntrl-click, 'view as pairs').
 
 
+>To continue on and regain control of your terminal, you can close IGV and it will give back terminal access. Alternatively, if you want to keep IGV running and continue on in your terminal, you can put IGV as a background process by doing the following keystrokes in the terminal window:  cntrl-z followed by 'bg' enter.
+
+
 #### Assess number of full-length coding transcripts
 
 Another very useful metric in evaluating your assembly is to assess the number of fully reconstructed coding transcripts.  This can be done by performing a BLASTX search of your assembled transcript sequences to a high quality database of protein sequences, such as provided by [SWISSPROT](http://www.uniprot.org/).  Searching a large protein database using BLASTX can take a while - longer than we want during this workshop, so instead, we'll search the mini-version of SWISSPROT that comes installed in our data/ directory:
