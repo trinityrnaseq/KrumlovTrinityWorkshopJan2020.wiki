@@ -344,7 +344,7 @@ To estimate transcript expression values, we'll use the [salmon](https://combine
 
     %  $TRINITY_HOME/util/align_and_estimate_abundance.pl --seqType fq  \
         --samples_file data/samples.txt  --transcripts trinity_out_dir/Trinity.fasta \
-        --est_method salmon  --trinity_mode   --prep_reference  --output_dir salmon
+        --est_method salmon  --trinity_mode   --prep_reference  
 
 
 The above should have generated separate sets of outputs for each of the sample replicates.  Examine the new contents of your working directory:
