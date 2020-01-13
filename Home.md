@@ -226,7 +226,7 @@ Now, align the reads to the assembly:
 
     %   bowtie2 --local --no-unal -x trinity_out_dir/Trinity.fasta \
           -q -1 data/wt_SRR1582651_1.fastq -2 data/wt_SRR1582651_2.fastq \
-          | samtools view -Sb - | samtools sort -o - - > bowtie2.bam
+          | samtools view -b | samtools sort -o bowtie2.bam
 
 
 .
